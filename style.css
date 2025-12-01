@@ -1,0 +1,135 @@
+/* الألوان المستخدمة: 
+   - #fdf0d5 (خلفية فاتحة جداً)
+   - #4b4865 (نص داكن أنيق)
+   - #e8a0ad (وردي ناعم - رئيسي)
+   - #c792ea (أرجواني فاتح - ثانوي)
+*/
+
+body {
+    font-family: 'Amiri', serif;
+    background-color: #fdf0d5;
+    color: #4b4865;
+    margin: 0;
+    padding: 0;
+    text-align: right; 
+    direction: rtl; 
+    line-height: 1.6;
+}
+
+header {
+    background-color: #e8a0ad;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(232, 160, 173, 0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-weight: 700;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #c792ea;
+    border-bottom: 2px solid #f0e6f2;
+    padding-bottom: 12px;
+    margin-top: 25px;
+    font-weight: 400;
+}
+
+/* تنسيق حقول الإدخال */
+.input-group {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #f0e6f2;
+    border-radius: 8px;
+    background-color: #fff9fc;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #4b4865;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c792ea;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: white;
+    /* إصلاح مشكلة عدم إمكانية الكتابة */
+    z-index: 2; 
+    position: relative; 
+}
+
+#solve-button {
+    background-color: #e8a0ad;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 25px;
+    width: 100%;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px rgba(232, 160, 173, 0.4);
+    transition: all 0.3s ease;
+}
+
+#solve-button:hover {
+    background-color: #c08092;
+    transform: translateY(-2px);
+}
+
+.result-box {
+    background-color: #f9f4fb;
+    border: 1px solid #c792ea;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: inset 0 0 8px rgba(199, 146, 234, 0.1);
+}
+
+.result-box p {
+    color: #e8a0ad;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* تنسيق خاص لعرض المعادلات الرياضية بواسطة MathJax */
+.math-output {
+    text-align: right; 
+    direction: ltr; 
+    overflow-x: auto;
+    font-size: 1.1em;
+}
+
+/* إصلاح مشكلة انعكاس النص العربي داخل MathJax */
+.MathJax .MJX-char[style*="font-family"] {
+    direction: rtl !important;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    background-color: #e8a0ad;
+    color: white;
+    font-size: 1em;
+    font-style: italic;
+    letter-spacing: 1px;
+}

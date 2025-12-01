@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Nemo2</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حديقة المعادلات الراقية - نيمو</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>💎 نيمو (Nemo) لحل المعادلات 💎</h1>
+    </header>
+
+    <main class="container">
+        
+        <section id="input-section">
+            <h2>اختيار نوع المعادلة وإدخال البيانات</h2>
+            
+            <div class="input-group">
+                <label for="equation-type">اختر نوع المعادلة:</label>
+                <select id="equation-type">
+                    <option value="logarithm">حل اللوغاريتمات $(\log_b x = y)$</option>
+                    <option value="trigonometry">حل الدوال المثلثية $(\sin, \cos, \tan, ...)$</option>
+                    <option value="fraction">الكسور (عدد صحيح، بسط، مقام)</option>
+                    <option value="root">حل الجذور والمتباينات (قريباً)</option>
+                </select>
+            </div>
+            
+            <div id="dynamic-inputs">
+                </div>
+
+            <button id="solve-button">حل المعادلة مع الشرح 📝</button>
+        </section>
+
+        <hr>
+
+        <section id="output-section">
+            <h2>النتائج والشرح</h2>
+            <div id="solution-output" class="result-box">
+                <p>الحل الرياضي:</p>
+                <div id="solution-result" class="math-output">---</div>
+                <p>الشرح خطوة بخطوة:</p>
+                <div id="explanation-result" class="math-output">---</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>صنع بجمال وإتقان من قبل آمنة ✨</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
